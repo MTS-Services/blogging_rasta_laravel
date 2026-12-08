@@ -3,8 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node initiate && node initiate && node initiate && node initiate && vite build",
-    "dev": "node initiate && node initiate && node initiate && node initiate && vite"
+    "build": "node init && node initiate && node initiate && node initiate && node initiate && vite build",
+    "dev": "node init && node initiate && node initiate && node initiate && node initiate && vite"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.11",
